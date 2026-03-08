@@ -1,0 +1,9 @@
+# Arquivo com credenciais do banco de dados (NUNCA SUBIR)
+db.properties
+
+# Arquivos compilados do Java (o GitHub só precisa do código fonte)
+bin/
+*.class
+
+# Configurações locais do VS Code
+.vscode/
